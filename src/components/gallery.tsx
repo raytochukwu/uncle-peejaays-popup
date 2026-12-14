@@ -86,7 +86,7 @@ export function Gallery() {
       >
         {gallery.map((item) => (
           <figure
-            key={item.caption}
+            key={item.src}
             className="frame"
             data-ratio={item.ratio}
           >
@@ -94,26 +94,18 @@ export function Gallery() {
               type="button"
               className="frame-hit"
               onClick={() => open(item)}
-              disabled={!item.src}
-              aria-label={item.src ? `Open ${item.caption}` : item.caption}
+              aria-label={`Open ${item.caption}`}
             >
               <span className="holes" aria-hidden="true" />
               <span className="frame-window">
-                {item.src ? (
-                  <Image
-                    src={item.src}
-                    alt={item.alt}
-                    fill
-                    sizes="(max-width: 700px) 72vw, 420px"
-                    quality={70}
-                    className="frame-photo"
-                  />
-                ) : (
-                  <span className="frame-art" style={{ background: item.tone }}>
-                    <span className="frame-watermark">Pop Up</span>
-                    <span className="frame-title">{item.caption}</span>
-                  </span>
-                )}
+                <Image
+                  src={item.src}
+                  alt={item.alt}
+                  fill
+                  sizes="(max-width: 700px) 72vw, 420px"
+                  quality={70}
+                  className="frame-photo"
+                />
               </span>
               <span className="holes" aria-hidden="true" />
             </button>
