@@ -25,6 +25,12 @@ export function Footer() {
           </ul>
         </div>
         <div>
+          <p className="footer-label">Contact</p>
+          <p>
+            <a href={`tel:${event.phone}`}>{event.phoneDisplay}</a>
+          </p>
+        </div>
+        <div>
           <p className="footer-label">Night</p>
           <p>
             {event.dateShort}

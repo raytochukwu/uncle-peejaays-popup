@@ -1,17 +1,21 @@
 /**
  * Every "Get tickets" control reads this one value.
- * It stays on this landing page until the live ticket URL is ready.
- * Paste that URL here and the buttons will leave the site.
+ * External URLs open the ticket site in a new tab.
  */
-export const ticketUrl = "#tickets";
+export const ticketUrl = "https://selar.com/9ns7751qg5";
 
 export const event = {
   name: "Uncle Peejaay's Pop Up",
   kicker: "A theater arts and music experience",
-  curator: "Yookuzyyy",
+  curator: "YOO KUZYYY",
   dateLabel: "Saturday, 13 March 2027",
   dateShort: "13 Mar 2027",
-  time: "5:00 PM",
+  time: "4:00 PM",
+  timeHour: "4:00",
+  timeMeridiem: "PM",
+  timeShort: "4PM",
+  phone: "+2348120886019",
+  phoneDisplay: "+234 812 088 6019",
   venue: "The National Theatre",
   room: "Main Bowl",
   city: "Lagos",
@@ -20,8 +24,8 @@ export const event = {
 };
 
 export const socials = [
-  { label: "Uncle Peejaay", href: "https://www.instagram.com/dj_peejaay/" },
-  { label: "Yookuzyyy", href: "https://www.instagram.com/yoo_kuzyyy/" },
+  { label: "@dj_peejaay", href: "https://www.instagram.com/dj_peejaay/" },
+  { label: "@yoo_kuzyyy", href: "https://www.instagram.com/yoo_kuzyyy/" },
 ];
 
 export const pillars = [
@@ -54,7 +58,7 @@ export const marquee = [
   "The audience",
   "National Theatre",
   "13 March 2027",
-  "Curated by Yookuzyyy",
+  "Curated by YOO KUZYYY",
 ];
 
 export type GalleryItem = {

@@ -48,7 +48,7 @@ export function Hero() {
           <div className="poster-shell">
             <Image
               src="/hero.jpg"
-              alt="Uncle Peejaay at the decks in front of the National Theatre. Poster for Uncle Peejaay's Pop Up, Saturday 13 March 2027 at 5PM."
+              alt="Uncle Peejaay at the decks in front of the National Theatre. Poster for Uncle Peejaay's Pop Up, Saturday 13 March 2027 at 4PM."
               width={819}
               height={1024}
               priority

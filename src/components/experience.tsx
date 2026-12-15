@@ -59,8 +59,8 @@ export function Experience() {
           <div>
             <dt>Show</dt>
             <dd>
-              5:00
-              <small>PM</small>
+              {event.timeHour}
+              <small>{event.timeMeridiem}</small>
             </dd>
           </div>
           <div>

@@ -1437,6 +1437,11 @@ body.menu-open .ticket-bar {
     padding-top: 6.5rem;
   }
 
+  .footer-grid {
+    grid-template-columns: 1.3fr 0.8fr 0.9fr 1.1fr 0.7fr;
+    align-items: start;
+  }
+
   .pass-main {
     padding: 1.5rem 1.6rem 1.25rem;
   }

@@ -31,7 +31,7 @@ const script = Great_Vibes({
 
 const title = "Uncle Peejaay's Pop Up";
 const description =
-  "A theater arts and music experience at the National Theatre, Lagos. Saturday 13 March 2027, 5PM. Curated by Yookuzyyy.";
+  "A theater arts and music experience at the National Theatre, Lagos. Saturday 13 March 2027, 4PM. Curated by YOO KUZYYY.";
 
 export const metadata: Metadata = {
   title,
@@ -54,7 +54,8 @@ const jsonLd = {
   "@type": "MusicEvent",
   name: event.name,
   description,
-  startDate: "2027-03-13T17:00:00+01:00",
+  startDate: "2027-03-13T16:00:00+01:00",
+  telephone: event.phone,
   eventStatus: "https://schema.org/EventScheduled",
   eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
   image: "/hero.jpg",

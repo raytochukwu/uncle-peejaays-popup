@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { TicketLink } from "@/components/ticket-link";
+import { event } from "@/lib/content";
 
 const links = [
   { href: "#experience", label: "The night" },
@@ -93,7 +94,7 @@ export function Nav() {
       </nav>
       <p className="menu-meta">
         Saturday 13 March 2027
-        <span>5PM · National Theatre, Lagos</span>
+        <span>{event.timeShort} · National Theatre, Lagos</span>
       </p>
       <TicketLink className="btn menu-cta">
         Get tickets <span className="arrow">→</span>
@@ -116,7 +117,7 @@ export function TicketBar() {
   return (
     <div className={`ticket-bar ${show ? "is-on" : ""}`}>
       <div>
-        <strong>13 Mar · 5PM</strong>
+        <strong>13 Mar · {event.timeShort}</strong>
         <span>National Theatre, Lagos</span>
       </div>
       <TicketLink className="btn btn-small">

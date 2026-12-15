@@ -60,7 +60,7 @@ export function Venue() {
           <h2>
             Saturday.
             <br />
-            Five o&apos;clock.
+            Four o&apos;clock.
           </h2>
           <p>National Theatre, Lagos. One night.</p>
           <TicketLink className="btn btn-dark">
